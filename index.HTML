@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER (Flexbox) ===== -->
+    <header class="header">
+        <h1 class="logo">MyWebProject</h1>
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#form-section">Register</a>
+            <a href="#table-section">Students</a>
+            <a href="#gallery">Gallery</a>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <h2>Welcome to the Student Portal</h2>
+        <p>Register your details below and view the records in the table.</p>
+    </section>
+
+    <!-- ===== FORM SECTION ===== -->
+    <section id="form-section" class="container">
+        <h2 class="section-title">Student Registration Form</h2>
+
+        <form action="#" method="post" class="form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210">
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Course</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select a course --</option>
+                    <option value="html">HTML &amp; CSS</option>
+                    <option value="js">JavaScript</option>
+                    <option value="react">React</option>
+                    <option value="node">Node.js</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                    <label><input type="radio" name="gender" value="other"> Other</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Skills</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="skills" value="html"> HTML</label>
+                    <label><input type="checkbox" name="skills" value="css"> CSS</label>
+                    <label><input type="checkbox" name="skills" value="js"> JavaScript</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write something about yourself..."></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Submit</button>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- ===== TABLE SECTION ===== -->
+    <section id="table-section" class="container">
+        <h2 class="section-title">Student Records</h2>
+
+        <div class="table-wrapper">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Aarav Sharma</td>
+                        <td>aarav@example.com</td>
+                        <td>HTML &amp; CSS</td>
+                        <td><span class="badge badge-success">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Priya Patel</td>
+                        <td>priya@example.com</td>
+                        <td>JavaScript</td>
+                        <td><span class="badge badge-warning">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Rohan Singh</td>
+                        <td>rohan@example.com</td>
+                        <td>React</td>
+                        <td><span class="badge badge-danger">Inactive</span></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Sneha Verma</td>
+                        <td>sneha@example.com</td>
+                        <td>Node.js</td>
+                        <td><span class="badge badge-success">Active</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY (CSS Grid) ===== -->
+    <section id="gallery" class="container">
+        <h2 class="section-title">Course Cards</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>HTML &amp; CSS</h3>
+                <p>Learn the structure and styling of web pages.</p>
+            </div>
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Add interactivity and logic to your websites.</p>
+            </div>
+            <div class="card">
+                <h3>React</h3>
+                <p>Build fast, component-based user interfaces.</p>
+            </div>
+            <div class="card">
+                <h3>Node.js</h3>
+                <p>Create server-side applications and APIs.</p>
+            </div>
+            <div class="card">
+                <h3>Databases</h3>
+                <p>Store and manage data with SQL and NoSQL.</p>
+            </div>
+            <div class="card">
+                <h3>Git &amp; GitHub</h3>
+                <p>Track changes and collaborate on code.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER (Flexbox) ===== -->
+    <footer class="footer">
+        <p>&copy; 2026 MyWebProject. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+
+</body>
+</html>
